@@ -6,6 +6,7 @@
 
 ### __Coppie fazioni:__
 * AndreaMC: AndreaC, AndreaM;
+* AncoraDaDecidere: Stefano, Leonardo;
 
 ### __Coordinate Utili:__
 #### __Overworld__
